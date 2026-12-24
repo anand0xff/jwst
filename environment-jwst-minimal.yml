@@ -1,0 +1,16 @@
+name: jwst
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - pip
+  - jupyterlab
+  - clang_osx-arm64
+  - pip:
+      - jupyterlab-vim
+      - astroquery
+      - pandas
+      - jinja2
+      - jupytext
+      - -e .[test,docs]
